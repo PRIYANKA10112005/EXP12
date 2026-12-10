@@ -1,4 +1,4 @@
-# EXP12
+# EXP_12
 # Face Detection using Haar Cascades with OpenCV and Matplotlib
 # Name : PRIYANKA P
 # Reg no : 212224230212
